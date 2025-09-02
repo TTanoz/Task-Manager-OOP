@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE/Editor settings
+.vscode/
+.idea/
+
+# Pytest cache and reports
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Data folder (keep data structure but ignore real data)
+data/data.json
+
+# Pipenv environment files
+Pipfile.lock
